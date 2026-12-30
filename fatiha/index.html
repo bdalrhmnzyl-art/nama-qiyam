@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <title>تلقين سورة الفاتحة</title>
-<meta name="claude:search" content="صفحة تعليمية لتلقين سورة الفاتحة كلمة كلمة، تبدأ بالبسملة: تُسمع كل كلمة وحدها وتتكرر ثلاث مرات أو بالعدد الذي يختاره المتعلم، مع وقفة للترديد، وقسم للتهجي بالمقاطع مستلهم من القاعدة النورانية، وقسم للحروف يُنطق فيه كل حرف من حروف الآية بحركته. تصميم كحلي وسماوي بخط المصحف. تعليم القرآن للأطفال، تحفيظ، تهجي.">
+<meta name="claude:search" content="صفحة تعليمية لتلقين سورة الفاتحة كلمة كلمة، تبدأ بالبسملة: تُسمع كل كلمة وحدها وتتكرر ثلاث مرات أو بالعدد الذي يختاره المتعلم، مع وقفة للترديد، وقسم للتهجي بالمقاطع مستلهم من القاعدة النورانية، وقسم للحروف بحركاتها، ومصحح يسجل فيه القارئ صوته فيراجع له النموذج كل حرف. تصميم كحلي وسماوي بخط المصحف. تعليم القرآن للأطفال، تحفيظ، تهجي.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Tajawal:wght@400;500;700;900&display=swap">
 <style>
@@ -18,7 +18,7 @@ h1{color:var(--blue);font-weight:900;font-size:clamp(30px,5vw,44px);line-height:
 .stage{background:var(--blue);color:#fff;padding-block:18px 26px;text-align:center}
 #big{--f:clamp(64px,17vw,104px);height:calc(var(--f)*2.3);display:grid;place-content:center;padding-bottom:calc(var(--f)*.4);font:400 var(--f)/1.9 "Amiri Quran",Amiri,serif;white-space:nowrap}
 .tabs{display:flex;justify-content:center;gap:4px;background:#143768;border-radius:12px;padding:4px;width:max-content;margin-inline:auto}
-.tabs button{border:0;background:none;color:#fff;min-height:44px;padding:4px clamp(14px,4vw,26px);border-radius:9px;font-weight:700;font-size:18px}
+.tabs button{border:0;background:none;color:#fff;min-height:44px;padding:4px clamp(9px,2.6vw,26px);border-radius:9px;font-weight:700;font-size:18px}
 .tabs [aria-pressed=true]{background:#fff;color:var(--blue)}
 #big.all{font-size:clamp(27px,7.4vw,68px)}
 #dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;min-height:18px}
@@ -51,6 +51,28 @@ h1{color:var(--blue);font-weight:900;font-size:clamp(30px,5vw,44px);line-height:
 #big,#words span,#lets b,#lets p,#let b{pointer-events:none}
 [hidden]{display:none!important}
 
+/* المصحح */
+body:not(.rec) #rec,body:not(.rec) #rnote,body.rec #talq,body.rec main>:not(.stage):not(#rnote){display:none}
+#rpick{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:16px}
+#rpick button{border:2px solid #4a76b3;border-radius:10px;background:none;color:#fff;min-height:48px;min-width:64px;padding:2px 12px;font-weight:700}
+#rpick .q{font:400 21px/1.9 "Amiri Quran",Amiri,serif;pointer-events:none}
+#rpick [aria-pressed=true]{background:#fff;color:var(--blue);border-color:#fff}#rpick button:disabled{opacity:.6}
+#rbig{height:200px;display:grid;place-content:center;font:400 clamp(60px,16vw,90px)/1.9 "Amiri Quran",Amiri,serif;white-space:nowrap;pointer-events:none}
+#rbig.all{font-size:clamp(27px,7.4vw,68px)}
+#rmsg{font-weight:500;font-size:18px;min-height:3.2em;max-width:52ch;margin-inline:auto;display:grid;place-content:center}
+#rec .go{flex-wrap:wrap}.go #rgo{background:var(--gold);color:var(--ink);font-size:20px;font-weight:900;flex:1 0 100%;max-width:340px}
+.go #rgo.live{background:#c62828;color:#fff}
+#rnote{padding-block:20px 34px}#rnote>*+*{margin-top:12px}#rnote>p{max-width:74ch}#rnote a{color:var(--blue)}
+.rw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.rw>li{border:2px solid var(--line);border-radius:12px;padding:0 12px 14px;text-align:center}
+.rw p{font:400 34px/2.2 "Amiri Quran",Amiri,serif;color:var(--blue);padding-bottom:.4em;pointer-events:none}
+.rw div{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.rw div button{border:0;border-radius:10px;width:62px;padding:0 2px 8px;font-weight:700;font-size:15px}
+.rw b{display:block;font:400 30px/1.9 "Amiri Quran",Amiri,serif;padding-bottom:12px;pointer-events:none}
+.rw .ok{background:#e2f3e6;color:#175a2b}.rw .doubt{background:#fff0c9;color:#6b4700}.rw .bad{background:#c62828;color:#fff}
+.rw ul{margin:12px 0 0;padding:0;list-style:none;text-align:start}.rw ul li+li{margin-top:6px}
+.hear{margin-top:12px;border:0;border-radius:10px;background:var(--sky);color:var(--blue);min-height:46px;padding:4px 18px;font-weight:700}
+
 h2,legend{font-weight:900;font-size:22px;color:var(--blue);padding:0;margin-bottom:10px}
 .sp{padding-block:14px 28px}
 #let{display:flex;flex-wrap:wrap;gap:8px}
@@ -77,17 +99,28 @@ footer{padding-block:20px 34px;color:var(--mut);font-size:15px}
 
 <main>
 <section class="stage"><div class="w">
-<div class="tabs"><button id="mw">الكلمات</button><button id="ms">التهجي</button><button id="ml">الحروف</button></div>
+<div class="tabs"><button id="mw">الكلمات</button><button id="ms">التهجي</button><button id="ml">الحروف</button><button id="mr">المصحح</button></div>
+<div id="rec">
+<div id="rpick" role="group" aria-label="ما الذي ستقرؤه؟"></div>
+<div id="rbig" lang="ar"></div>
+<p id="rmsg" aria-live="polite"></p>
+<div class="go"><button id="rgo"></button><button id="rref">اسمع الصواب</button><button id="rmine" hidden>اسمع قراءتك</button></div>
+</div>
+<div id="talq">
 <div id="big" lang="ar"></div>
 <div id="dots" aria-hidden="true"></div>
 <p id="say" aria-live="polite"></p>
 <div class="go"><button id="prev">السابق</button><button id="play">ابدأ</button><button id="next">التالي</button></div>
 <button id="aya">استمع للآية كاملة بصوت الحصري</button>
+</div>
 </div></section>
+<div class="w" id="rnote"><div id="rout"></div>
+<p><b>تنبيه:</b> هذا المعلّم القرآني نموذج ذكاء اصطناعي قد يخطئ؛ فهو للإعانة فقط ولا يُعتمد عليه، وليس بديلاً عن معلّمٍ مُتقِنٍ مُجاز؛ لأنّ القرآن لا يُؤخذ إلا بالمشافهة.</p>
+<p>تسجيلك يبقى في جهازك ولا يُرسل إلى أحد. النموذج من مشروع <a href="https://github.com/obadx/quran-muaalem">المعلم القرآني</a> برخصة <a href="https://github.com/obadx/quran-muaalem/blob/main/LICENSE">QML 1.1</a>.</p></div>
 
 <div class="w">
 <ol id="words" aria-label="كلمات الآية"></ol>
-<p id="how">يُقرأ كل مقطع وحده، والحرف الساكن مع ما قبله، ثم تُجمع المقاطع في الكلمة. همزة الوصل منطوقة هنا لأننا نبدأ بالكلمة، وتسقط عند وصلها بما قبلها.</p>
+<p id="how">يُقرأ كل مقطع وحده، والحرف الساكن مع ما قبله، ثم تُجمع المقاطع في الكلمة. همزة الوصل منطوقة هنا لأننا نبدأ بالكلمة، وتسقط عند وصلها بما قبلها. وإطالة الصوت هنا للتعليم فقط، أما في التلاوة فالحركة قصيرة.</p>
 <ol id="lets"></ol>
 <section class="sp" id="spell"><h2>تهجي الكلمة</h2><ol id="let"></ol></section>
 </div>
@@ -98,12 +131,14 @@ footer{padding-block:20px 34px;color:var(--mut);font-size:15px}
 <div class="row" id="pre"></div></fieldset>
 <fieldset><legend>الوقفة للترديد بعد كل مرة</legend><div class="row" id="gap">
 <label><input type="radio" name="gap" value="0">بلا وقفة</label><label><input type="radio" name="gap" value="1.3">قصيرة</label><label><input type="radio" name="gap" value="2.5">طويلة</label></div></fieldset>
+<fieldset id="lenf"><legend>مدة صوت الحرف</legend><div class="row" id="len">
+<label><input type="radio" name="len" value="short">كما في التلاوة</label><label><input type="radio" name="len" value="long">أطول وأوضح</label></div></fieldset>
 <fieldset><legend>ما الذي يُقرأ؟</legend><div class="row" id="scope">
 <label><input type="radio" name="scope" value="all"><span id="sa"></span></label><label><input type="radio" name="scope" value="one"><span id="so"></span></label></div></fieldset>
 <fieldset id="end"><legend>الختام</legend><label class="full"><input type="checkbox" id="full">اقرأ الآية كاملة بصوت الحصري بعد آخر كلمة</label></fieldset>
 </div></div>
 </main>
-<footer><div class="w">نطق الكلمات من تسجيلات موقع Quran.com، وتلاوة الآية كاملة للشيخ محمود خليل الحصري من موقع EveryAyah. أصوات الحروف والمقاطع مقتطعة من تسجيلات الكلمات نفسها. الحروف الرمادية في قسم الحروف لا تُنطق عند الوصل.</div></footer>
+<footer><div class="w">نطق الكلمات من تسجيلات موقع Quran.com، وتلاوة الآية كاملة للشيخ محمود خليل الحصري من موقع EveryAyah. أصوات الحروف والمقاطع مقتطعة من تسجيلات الكلمات نفسها، والطويلة منها مُدّت بالحاسوب للتوضيح. الحروف الرمادية في قسم الحروف لا تُنطق عند الوصل.</div></footer>
 
 <script>
 {
@@ -129,7 +164,7 @@ const SYT=AYA.words.map((_,w)=>SYL.map((x,i)=>x.w==w?`<button data-i="${i}"${x.f
 const LIST={w:AYA.words,s:SYL,l:LET};
 const $=i=>document.getElementById(i),K='talqin-fatiha';
 let L=AYA.words;
-const S={n:3,gap:1.3,scope:'all',full:true,mode:'w'};
+const S={n:3,gap:1.3,scope:'all',full:true,mode:'w',len:'long'};
 try{Object.assign(S,JSON.parse(localStorage.getItem(K)))}catch{}
 L=LIST[S.mode]||L;
 const au=new Audio;au.preload='auto';
@@ -139,7 +174,7 @@ const times=n=>n==1?'مرة واحدة':n==2?'مرتين':n>=3&&n<=10?n+' مرا
 function draw(){
  const m=S.mode,l=m!='w';
  for(const k of'wsl')$('m'+k).setAttribute('aria-pressed',m==k);
- $('words').hidden=$('spell').hidden=l;$('lets').hidden=!l;$('end').hidden=m=='l';$('how').hidden=m!='s';
+ $('words').hidden=$('spell').hidden=l;$('lets').hidden=!l;$('end').hidden=m=='l';$('how').hidden=m!='s';$('lenf').hidden=m=='w';
  $('sa').textContent=m=='s'?'الآية كلها':'الكل بالترتيب';$('so').textContent=m=='s'?'الكلمة المختارة فقط':'المختار فقط';
  if(l&&$('lets').dataset.m!=m){
   $('lets').dataset.m=m;$('lets').setAttribute('aria-label',m=='s'?'مقاطع الآية':'حروف الآية');
@@ -163,6 +198,8 @@ function draw(){
 }
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch{}};
 const sound=f=>new Promise((ok,no)=>{au.onended=()=>ok(au.duration||1);au.onerror=no;au.src=f;au.play().catch(no)});
+// النسخة الطويلة من صوت الحرف أو المقطع: letters/1_1 ← long/l1_1
+const voice=a=>S.len=='long'?a.replace('audio/letters/','audio/long/l').replace('audio/parts/','audio/long/p'):a;
 const wait=s=>new Promise(r=>setTimeout(r,s*1000));
 function stop(){run++;on=false;au.pause()}
 async function start(){
@@ -171,7 +208,7 @@ async function start(){
   if(!whole)for(;;){
    // عند الاستئناف تُعاد المرة التي أُوقفت
    for(rep=Math.max(1,Math.min(rep,S.n));;rep++){
-    draw();const d=await sound(L[cur].a);if(!live())return;
+    draw();const d=await sound(voice(L[cur].a));if(!live())return;
     await wait(Math.max(S.mode!='w'&&S.gap?S.gap:.35,d*S.gap));if(!live())return;
     if(rep>=S.n)break;
    }
@@ -184,19 +221,29 @@ async function start(){
  on=whole=false;rep=0;draw();
 }
 function pick(i,go){stop();cur=i;rep=0;whole=false;msg='';if(go)start();else draw()}
-function mode(m){if(S.mode==m)return;stop();S.mode=m;L=LIST[m];save();pick(0)}
+function mode(m){muallim(false);if(S.mode==m){draw();return}stop();S.mode=m;L=LIST[m];save();pick(0)}
+// المصحح وحدة مستقلة تُحمَّل عند فتحها فقط
+let mu=null;
+function muallim(open){
+ document.body.classList.toggle('rec',open);$('mr').setAttribute('aria-pressed',open);
+ if(open){
+  stop();draw();for(const k of'wsl')$('m'+k).setAttribute('aria-pressed',false);
+  (mu??=import('./muallim/ui.js')).then(m=>m.open()).catch(()=>{mu=null;$('rmsg').textContent='تعذّر فتح المصحح. حدّث الصفحة.'});
+ }else mu?.then(m=>m.close());
+}
+window.talqinStop=()=>{if(on)stop()};
 function setN(v){S.n=Math.max(1,Math.min(50,Math.round(+v)||3));if(!on)rep=Math.min(rep,S.n);save();draw()}
 
 $('words').innerHTML=L.map((w,i)=>`<li><button data-i="${i}"><span>${w.t}</span></button></li>`).join('');
 $('pre').innerHTML=[1,3,5,7,10].map(n=>`<button data-n="${n}" aria-label="${times(n)}">${n}</button>`).join('');
-$('mw').onclick=()=>mode('w');$('ms').onclick=()=>mode('s');$('ml').onclick=()=>mode('l');
+$('mw').onclick=()=>mode('w');$('ms').onclick=()=>mode('s');$('ml').onclick=()=>mode('l');$('mr').onclick=()=>muallim(true);$('mr').setAttribute('aria-pressed',false);
 $('words').onclick=$('lets').onclick=e=>{const b=e.target.closest('button');if(b&&b.dataset.i)pick(+b.dataset.i,true)};
 $('pre').onclick=e=>{const b=e.target.closest('button');if(b)setN(b.dataset.n)};
 $('play').onclick=()=>{if(on){stop();draw()}else start()};
 $('aya').onclick=()=>{stop();rep=0;whole=true;start()};
 $('prev').onclick=()=>pick(whole?cur:cur-1,on);$('next').onclick=()=>pick(cur+1,on);
 $('less').onclick=()=>setN(S.n-1);$('more').onclick=()=>setN(S.n+1);$('n').onchange=e=>setN(e.target.value);
-for(const k of['gap','scope']){
+for(const k of['gap','scope','len']){
  const r=[...document.getElementsByName(k)];(r.find(x=>x.value==S[k])||r[1]).checked=true;
  $(k).onchange=e=>{S[k]=k=='gap'?+e.target.value:e.target.value;save()};
 }
