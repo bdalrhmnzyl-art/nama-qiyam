@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
-<title>الراء المفخمة والمرققة</title>
-<meta name="claude:search" content="صفحة تعليمية عن أحكام الراء في التجويد: متى تفخم ومتى ترقق. تبدأ بشرح الحكم في أربع خطوات، ثم رسم للفم يبين وضع اللسان، ومقارنة بالصوت، ومثال قرآني مسموع لكل حالة بتلاوة الشيخ الحصري، وأسئلة تدل على الحكم، وورقة ملخصة للطباعة، وخانة يكتب فيها الطالب سؤاله فيجد إجابته أو يرسله إلى معلمه، واختبار قصير. تصميم كحلي وسماوي بخط المصحف. تعليم التجويد لطلاب الحلقات.">
+<title>أحكام التجويد</title>
+<meta name="claude:search" content="موقع تعليمي لأحكام التجويد يبدأ بشاشة أقسام: أحكام النون الساكنة والتنوين، والراء المفخمة والمرققة. يختار الطالب القسم فيجد شرح الحكم، ورسمًا للفم، وأمثلة قرآنية مسموعة بتلاوة الشيخ الحصري، وأسئلة تدل على الحكم، وورقة ملخصة للطباعة، وخانة يكتب فيها سؤاله، واختبارًا قصيرًا. تصميم كحلي وسماوي بخط المصحف. لطلاب حلقات القرآن.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Tajawal:wght@400;500;700;900&display=swap">
 <style>
@@ -13,18 +13,18 @@ h1,h2,h3,p,ul,figure{margin:0;padding:0}ul{list-style:none}
 button{font:inherit;color:inherit;cursor:pointer}[hidden]{display:none!important}
 :focus-visible{outline:3px solid #a85f0f;outline-offset:3px}
 .w{max-width:1100px;margin-inline:auto;padding-inline:max(16px,3vw)}
-.f{--c:var(--f);--b:var(--fb)}.r{--c:var(--r);--b:var(--rb)}.w2{--c:var(--w);--b:var(--wb)}
-header,#look{background:var(--blue);color:#fff}header{padding-block:24px}#look h2{color:#fff}.lk{font-size:18px;margin-top:4px}#look .duo h2{color:var(--c)}
+.f{--c:var(--f);--b:var(--fb)}.r{--c:var(--r);--b:var(--rb)}.w2{--c:var(--w);--b:var(--wb)}.g{--c:#1f6b3a;--b:#e4f3e8}
+header,[data-s=look]{background:var(--blue);color:#fff}header{padding-block:24px}[data-s=look] h2{color:#fff}.lk{font-size:18px;margin-top:4px}[data-s=look] .duo h2{color:var(--c)}
 h1{font-weight:900;font-size:clamp(32px,6vw,52px);line-height:1.15}
 header p{max-width:56ch;margin-top:8px;font-size:18px}
-.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,22px);margin-top:20px}
-.duo figure{background:#fff;color:var(--ink);border-radius:16px;overflow:hidden;text-align:center;padding-bottom:16px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,22px);margin-top:20px}.duo.n{grid-template-columns:repeat(6,minmax(0,1fr))}.duo.n figure{grid-column:span 2}.duo.n figure:nth-child(n+4){grid-column:span 3}.duo.n figure:nth-child(n+4) svg{height:300px}
+.duo figure{display:flex;flex-direction:column;align-items:center;background:#fff;color:var(--ink);border-radius:16px;overflow:hidden;text-align:center;padding-bottom:16px}
 .duo svg{display:block;width:100%;height:auto;background:var(--b)}
 .duo h2{color:var(--c);font-size:clamp(21px,3.6vw,30px);margin-top:10px}
-.duo figcaption{padding-inline:12px;font-size:16px;line-height:1.55}
+.duo figcaption{padding-inline:12px;font-size:16px;line-height:1.55;flex:1}
 .duo button{margin-top:12px;border:0;border-radius:12px;background:var(--c);color:#fff;font-weight:700;min-height:50px;padding:6px 18px}
 .both{display:block;margin:16px auto 0;border:0;border-radius:12px;background:var(--gold);color:var(--ink);font-weight:900;font-size:19px;min-height:56px;padding:6px 26px}
-#explain h3{color:var(--blue);font-size:23px;font-weight:900;margin-top:26px}.rd{max-width:74ch;font-size:18px;margin-top:4px}
+[data-s=explain] h3{color:var(--blue);font-size:23px;font-weight:900;margin-top:26px}.rd{max-width:74ch;font-size:18px;margin-top:4px}
 .defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-top:14px}.defs div{background:var(--b);border-radius:14px;padding:16px 18px;font-size:18px}.defs b{display:block;color:var(--c);font-size:25px;font-weight:900;line-height:1.4}
 .steps{list-style:none;margin:10px 0 0;padding:0;counter-reset:s}.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,auto);gap:4px 16px;align-items:center;padding-block:16px;border-top:1px solid var(--line)}
 .steps li::before{content:counter(s,arabic-indic);width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;font-weight:900;font-size:22px;display:grid;place-content:center;align-self:start}
@@ -32,12 +32,12 @@ header p{max-width:56ch;margin-top:8px;font-size:18px}
 .sx button{border:0;border-radius:12px;background:var(--b);min-width:132px;padding:0 12px 8px;text-align:center}.sx button:hover{box-shadow:inset 0 0 0 2px var(--c)}.sx .q{display:block;font-size:28px;white-space:nowrap}.sx small{color:var(--c);font-weight:700;font-size:15px}
 nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:3}
 nav .w{display:flex;gap:4px;overflow-x:auto}
-nav a{flex:none;color:var(--blue);font-weight:700;text-decoration:none;min-height:50px;display:flex;align-items:center;padding-inline:12px}
+nav button{flex:none;border:0;background:var(--sky);border-radius:10px;color:var(--blue);font-weight:900;min-height:40px;margin-block:5px;padding-inline:14px;margin-inline-end:4px}nav a{flex:none;color:var(--blue);font-weight:700;text-decoration:none;min-height:50px;display:flex;align-items:center;padding-inline:12px}
 nav a:hover{text-decoration:underline;text-underline-offset:6px}
 section{padding-block:38px}
 h2{font-weight:900;font-size:clamp(26px,4vw,36px);line-height:1.25;color:var(--blue)}
 .sub{color:var(--mut);margin-top:4px;max-width:70ch}
-#ask{background:var(--sky)}
+[data-s=ask]{background:var(--sky)}
 #box{background:#fff;border-radius:16px;padding:20px;margin-top:16px;min-height:230px}
 #box h3{font-size:24px;font-weight:900}
 #box .o,#qz .o{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
@@ -61,75 +61,63 @@ h2{font-weight:900;font-size:clamp(26px,4vw,36px);line-height:1.25;color:var(--b
 table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:middle}
 th{background:var(--blue);color:#fff}td.q{font-size:26px;line-height:2;text-align:center;padding:0 8px 6px}
 td.k{background:var(--b);color:var(--c);font-weight:900;text-align:center}
-#quiz{background:var(--sky)}#qz{background:#fff;border-radius:16px;padding:18px;margin-top:16px;text-align:center;--c:var(--blue)}
+[data-s=quiz]{background:var(--sky)}#qz{background:#fff;border-radius:16px;padding:18px;margin-top:16px;text-align:center;--c:var(--blue)}
 #qz .q{font-size:clamp(38px,10vw,58px)}#qz .o{justify-content:center}#qz .ok{background:#1d6b35;border-color:#1d6b35;color:#fff}#qz .no{background:var(--f);border-color:var(--f);color:#fff}
 #why{min-height:3.4em;margin-top:12px;font-weight:500}
 .err{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:16px}.err li{background:var(--fb);border-radius:12px;padding:14px 16px}
 .err b{display:block;color:var(--f);font-size:18px}
-#question label{display:block;font-weight:700;margin-top:16px}
-#question textarea,#question input{width:100%;font:inherit;color:inherit;border:2px solid #8aa0b5;border-radius:12px;padding:10px 14px;background:#fff;display:block;margin-top:4px}#question input{max-width:360px;min-height:50px}
-#question h3{color:var(--blue);font-size:22px;margin-top:28px}
-#question details{border-bottom:1px solid var(--line)}#question summary{font-weight:700;font-size:18px;padding:12px 0;cursor:pointer;min-height:48px}#question details p{padding-bottom:8px;max-width:72ch}#question details a{display:inline-block;color:var(--blue);font-weight:700;padding-bottom:14px}
+[data-s=question] label{display:block;font-weight:700;margin-top:16px}
+[data-s=question] textarea,[data-s=question] input{width:100%;font:inherit;color:inherit;border:2px solid #8aa0b5;border-radius:12px;padding:10px 14px;background:#fff;display:block;margin-top:4px}[data-s=question] input{max-width:360px;min-height:50px}
+[data-s=question] h3{color:var(--blue);font-size:22px;margin-top:28px}
+[data-s=question] details{border-bottom:1px solid var(--line)}[data-s=question] summary{font-weight:700;font-size:18px;padding:12px 0;cursor:pointer;min-height:48px}[data-s=question] details p{padding-bottom:8px;max-width:72ch}[data-s=question] details a{display:inline-block;color:var(--blue);font-weight:700;padding-bottom:14px}
 #fa details{background:var(--rb);border:0;border-radius:12px;padding:0 16px;margin-top:10px}#fa>p{margin-top:14px;font-weight:700}
 #send{background:var(--wb);border-radius:14px;padding:16px;margin-top:16px}#send .o{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 #wa{background:var(--blue);color:#fff;border-radius:12px;min-height:50px;padding:6px 20px;font-weight:700;text-decoration:none;display:flex;align-items:center}#cm:not(:empty){margin-top:8px}
+.ph{margin-top:30px}#tops{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px;padding-block:14px 44px}
+#tops a{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;background:var(--sky);color:var(--ink);text-decoration:none}
+#tops a:hover{box-shadow:0 0 0 3px var(--gold)}#tops .big{background:var(--blue);color:#fff;font:400 clamp(84px,20vw,120px)/1 "Amiri Quran",Amiri,serif;height:210px;display:grid;place-content:center;padding-bottom:34px;overflow:hidden}
+#tops div{padding:16px 20px 20px;display:flex;flex-direction:column;flex:1}#tops b{font-size:26px;font-weight:900;color:var(--blue);line-height:1.35}
+#tops ul{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 16px}#tops li{background:#fff;color:var(--c);border-radius:8px;padding:2px 12px;font-weight:700}#tops .go{margin-top:auto;align-self:start;background:var(--gold);border-radius:12px;padding:10px 24px;font-weight:900}
+.lt{display:block;color:var(--c);font-weight:900;font-size:19px;letter-spacing:.02em}.how{margin-top:8px;padding-inline-start:22px}
 footer{background:var(--blue);color:#fff;padding-block:22px 30px;font-size:15px}footer a{color:#fff}
 .air{stroke-dasharray:10 9;animation:a 1.1s linear infinite}@keyframes a{to{stroke-dashoffset:-19}}
 @media(prefers-reduced-motion:reduce){.air{animation:none}}
-@media(max-width:760px){.steps li{grid-template-columns:44px minmax(0,1fr)}.sx{grid-column:1/-1}.sx button{flex:1;min-width:0;padding-inline:4px}.sx .q{font-size:25px}.case{grid-template-columns:minmax(0,1fr)}section{padding-block:28px}th,td{padding:6px;font-size:14px}td.q{font-size:21px;padding:0 4px 4px}}
-@media print{body>*:not(#sheet),#sheet .pl{display:none!important}#sheet{padding:0}body{font-size:12px}td.q{font-size:19px;line-height:1.8}th,td{padding:3px 8px;print-color-adjust:exact;-webkit-print-color-adjust:exact}@page{size:A4;margin:10mm}}
+@media(max-width:760px){.duo.n{grid-template-columns:minmax(0,1fr)}.duo.n figure,.duo.n figure:nth-child(n+4){grid-column:auto}.duo.n svg,.duo.n figure:nth-child(n+4) svg{height:250px}#tops .big{height:150px;font-size:80px}.steps li{grid-template-columns:44px minmax(0,1fr)}.sx{grid-column:1/-1}.sx button{flex:1;min-width:0;padding-inline:4px}.sx .q{font-size:25px}.case{grid-template-columns:minmax(0,1fr)}section{padding-block:28px}th,td{padding:6px;font-size:14px}td.q{font-size:21px;padding:0 4px 4px}}
+@media print{footer,#home,#topic>*:not([data-s=sheet]),.pl{display:none!important}[data-s=sheet]{padding:0}body{font-size:12px}td.q{font-size:19px;line-height:1.8}th,td{padding:3px 8px;print-color-adjust:exact;-webkit-print-color-adjust:exact}@page{size:A4;margin:10mm}}
 </style></head><body>
-<header><div class="w"><h1>الراء المفخمة والمرققة</h1>
-<p>متى تغلظ الراء ومتى ترق، بالشرح والرسم وصوت الشيخ.</p></div></header>
-<nav aria-label="أقسام الصفحة"><div class="w"><a href="#explain">الشرح</a><a href="#look">الرسم والصوت</a><a href="#ask">اعرف الحكم</a><a href="#cases">الحالات والأمثلة</a><a href="#errors">أخطاء شائعة</a><a href="#sheet">الورقة الملخصة</a><a href="#question">اسأل</a><a href="#quiz">اختبر نفسك</a></div></nav>
-<section id="explain"><div class="w"><h2>شرح الحكم</h2><div class="defs" id="defs"></div>
-<h3>لماذا الراء خاصة؟</h3><p id="whyra" class="rd"></p>
-<h3>القاعدة في أربع خطوات</h3><ol class="steps" id="steps"></ol></div></section>
-<section id="look"><div class="w"><h2>انظر واسمع</h2><p class="lk">الفرق كله في أقصى اللسان: يرتفع فتغلظ الراء، وينخفض فترق.</p>
-<div class="duo">
-<figure class="f" id="m1"><h2>مفخمة</h2><figcaption>أقصى اللسان مرتفع نحو الحنك</figcaption><button data-c="sukun-fath,0">▶ وَأَرْسَلَ</button></figure>
-<figure class="r" id="m2"><h2>مرققة</h2><figcaption>أقصى اللسان منخفض</figcaption><button data-c="sukun-kasr,0">▶ فِرْعَوْنَ</button></figure>
-</div><button class="both" id="both">▶ قارن: اسمعهما متتاليتين</button></div></section>
-
-<section id="ask"><div class="w"><h2>كيف أعرف حكم الراء؟</h2><p class="sub">أجب عن الأسئلة وستصل إلى الحكم مع مثاله.</p><div id="box" aria-live="polite"></div></div></section>
-<section id="cases"><div class="w"><h2>الحالات والأمثلة</h2><p class="sub">تحت كل مثال موجة صوت الشيخ، والجزء الملون فيها موضع الراء تقريبًا.</p><div id="list"></div></div></section>
-<section id="errors" style="padding-top:0"><div class="w"><h2>أخطاء شائعة</h2><ul class="err">
-<li><b>تكرير الراء</b>ارتعاد طرف اللسان أكثر من مرة، خصوصًا في المشددة مثل «الرّحمن». الصواب ضربة واحدة.</li>
-<li><b>ضم الشفتين عند التفخيم</b>التفخيم من أقصى اللسان، ولا عمل للشفتين فيه.</li>
-<li><b>ترقيق المفتوحة بعد كسر</b>في «بِرَبّ» الراء مفتوحة فتفخم، ولا أثر للكسرة التي قبلها.</li>
-<li><b>تفخيم «خبير» و«قدير» عند الوقف</b>الياء الساكنة قبل الراء توجب ترقيقها.</li></ul></div></section>
-<section id="sheet" style="padding-top:0"><div class="w"><h2>الورقة الملخصة</h2><button class="pl" id="print" style="margin-top:10px">اطبع الورقة</button><div class="sheet"><table><thead><tr><th>الحكم</th><th>حالة الراء</th><th>مثال</th></tr></thead><tbody id="tb"></tbody></table></div></div></section>
-<section id="question" style="padding-top:0"><div class="w"><h2>أشكل عليك شيء؟ اسأل</h2><p class="sub">اكتب سؤالك عن الراء، أو الكلمة التي أشكلت عليك، وستظهر لك أقرب الإجابات. وإن لم تجد جوابك فأرسل السؤال إلى معلمك.</p>
-<label for="qt">سؤالك</label><textarea id="qt" rows="3" maxlength="500" placeholder="مثال: ما حكم الراء في قدير؟"></textarea>
-<div id="fa" aria-live="polite"></div>
-<div id="send" hidden><p><b>لم تجد جوابك؟</b> أرسل سؤالك إلى معلمك بالواتساب.</p><label for="qn">اسمك (اختياري)</label><input id="qn" maxlength="60" autocomplete="name"><div class="o"><a id="wa" target="_blank" rel="noopener">أرسل إلى المعلم</a><button id="cp">انسخ السؤال</button></div><p id="cm" role="status"></p></div>
-<h3 id="ft">أسئلة يكثر السؤال عنها</h3><div id="fl"></div></div></section>
-<section id="quiz"><div class="w"><h2>اختبر نفسك</h2><p class="sub">انظر إلى الراء الملونة، ثم اختر حكمها. وبعد الإجابة تسمعها من الشيخ.</p><div id="qz"></div></div></section>
+<main id="home"><header><div class="w"><h1>أحكام التجويد</h1><p>اختر الموضوع لتبدأ بالشرح، ثم الرسم والصوت، ثم الاختبار.</p></div></header>
+<div class="w"><h2 class="ph">الأقسام</h2><div id="tops"></div></div></main>
+<main id="topic" hidden></main>
 <footer><div class="w">التجويد لا يُؤخذ إلا بالسماع والمشافهة، وهذه الصفحة تعين على ذلك ولا تغني عن الشيخ.<br>القواعد لرواية حفص عن عاصم. التلاوة للشيخ محمود خليل الحصري (المصحف المعلم) من <a href="https://everyayah.com">everyayah.com</a>، ونص الآيات من <a href="https://github.com/risan/quran-json">quran-json</a> برخصة CC BY.</div></footer>
-<script src="examples.js"></script><script src="lessons.js"></script>
+<script>const TOPICS=[]</script><script src="examples.js"></script><script src="noon.js"></script><script src="raa.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i),K={f:['f','مفخمة'],r:['r','مرققة'],w:['w2','يجوز الوجهان']};
-// رسم مقطع جانبي للفم. الوجه إلى اليسار، واللسان يتغير بين التفخيم والترقيق
-function mouth(up){
- const tongue=up?'M150 330C136 306 126 276 131 251C139 243 150 262 164 272C188 284 202 244 236 237C268 234 288 268 290 312L290 372C240 372 176 366 150 330Z'
-  :'M150 330C136 306 126 276 131 251C139 243 152 266 170 280C200 294 244 288 268 302C284 312 288 330 290 372C240 372 176 366 150 330Z';
- const c=up?'#b3261e':'#0f6b8f',air=up?'M294 392C300 330 304 262 270 240C240 226 170 226 128 238':'M294 392C300 320 284 280 244 268C200 258 160 244 128 240';
- return `<svg viewBox="20 40 400 360" role="img" aria-label="${up?'مقطع جانبي للفم: طرف اللسان عند اللثة وأقصاه مرتفع':'مقطع جانبي للفم: طرف اللسان عند اللثة وأقصاه منخفض'}">
- <path d="M130 0C110 50 106 80 108 108C108 124 98 138 86 154C72 174 52 186 50 198C50 210 64 214 82 215C90 217 90 224 86 230C74 236 68 244 72 252C78 260 92 259 100 257L100 276C84 274 74 282 78 294C82 302 92 302 92 310C78 322 80 344 100 354C124 364 154 360 178 368C192 376 196 388 198 420H440V0Z" fill="#f0c6a4"/>
+const $=i=>document.getElementById(i);let T,K;
+// رسم مقطع جانبي للفم. الوجه إلى اليسار، ويتغير اللسان والشفتان والحنك اللين بحسب الحكم
+const PT={tip:[131,250],near:[139,277],mid:[190,241],back:[236,250],low:[236,300],lips:[78,268],nose:[215,182],throat:[300,345]};
+const TONGUE={
+ tip:'C136 306 126 276 131 251C139 243 152 266 170 280C200 294 244 288 268 302C284 312 288 330 290 372',
+ back:'C136 306 126 276 131 251C139 243 150 262 164 272C188 284 202 244 236 237C268 234 288 268 290 312L290 372',
+ near:'C138 314 128 294 136 277C146 266 160 276 176 284C202 294 244 288 268 302C284 312 288 330 290 372',
+ mid:'C138 316 130 304 137 292C150 274 164 246 194 241C230 236 250 266 268 298C284 312 288 330 290 372',
+ rest:'C138 316 130 304 138 292C160 280 230 278 264 298C284 312 288 330 290 372'};
+function mouth(f){
+ const c=`var(--c)`,air=f.nose?'M296 392C302 330 306 280 303 238C298 200 266 180 216 178C160 174 112 186 82 209':f.tongue=='back'?'M294 392C300 330 304 262 270 243C240 236 170 230 128 240':'M294 392C300 320 284 280 244 268C200 258 160 244 122 252';
+ const [dx,dy]=PT[f.dot];
+ return `<svg viewBox="20 40 400 360" role="img" aria-label="مقطع جانبي للفم: ${f.cap}">
+ <path d="M130 0C110 50 106 80 108 108C108 124 98 138 86 154C72 174 52 186 50 198C50 210 64 214 82 215C90 217 90 224 86 230C74 236 68 244 72 252C78 260 92 259 100 257L100 276C84 274 74 282 78 294C82 302 92 302 92 310C78 322 80 344 100 354C124 364 154 360 178 368C192 376 196 388 198 420H900V0Z" fill="#f0c6a4"/>
  <path d="M84 211C96 190 118 162 152 158C200 152 250 160 282 186C312 210 318 250 318 300V420H262V372L150 340C126 330 108 306 100 276V257L112 240C140 222 190 218 240 224L282 222C260 228 180 222 118 216Z" fill="#8f3b3f"/>
- <path d="M108 212C170 205 226 204 252 211C284 219 299 240 297 268C292 276 284 272 281 262C274 240 256 233 232 230C190 225 150 226 126 243L112 243L104 234C100 226 102 214 108 212Z" fill="#e8959a"/>
+ <path d="${f.nose?'M108 212C170 205 226 204 252 211C284 219 299 240 297 268C292 276 284 272 281 262C274 240 256 233 232 230':'M108 212C170 205 226 204 256 204C284 202 304 206 317 222C316 238 296 240 272 235C256 232 246 231 232 230'}C190 225 150 226 126 243L112 243L104 234C100 226 102 214 108 212Z" fill="#e8959a"/>
  <path d="M112 236H126L123 262C120 267 115 266 113 260Z" fill="#fff"/><path d="M110 304L112 280C115 275 121 276 123 282L128 312Z" fill="#fff"/>
- <path d="${tongue}" fill="#d9565f"/><path d="${air}" class="air" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
- ${up?`<path d="M236 330V262M222 278L236 258L250 278" fill="none" stroke="#ffd166" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`:`<path d="M232 304V346M218 332L232 350L246 332" fill="none" stroke="#ffd166" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`}
- <circle cx="131" cy="250" r="9" fill="#ffd166" stroke="#12233d" stroke-width="2"/>
- <g font-family="Tajawal,sans-serif" font-weight="700" font-size="28" fill="#12233d" text-anchor="middle"><path d="M131 241L176 130M236 ${up?250:300}L330 128" stroke="#12233d" stroke-width="2" fill="none"/>
- <rect x="134" y="82" width="104" height="48" rx="10" fill="#fff"/><text x="186" y="116">الطرف</text>
- <rect x="266" y="82" width="126" height="48" rx="10" fill="${c}"/><text x="329" y="116" fill="#fff">الأقصى</text></g></svg>`}
-$('m1').insertAdjacentHTML('afterbegin',mouth(true));$('m2').insertAdjacentHTML('afterbegin',mouth(false));
+ ${f.lips?'<path d="M84 238C66 244 56 256 65 269C56 281 64 296 84 302L104 302V238Z" fill="#d07f77"/><path d="M65 269H104" stroke="#8f3b3f" stroke-width="3"/>':''}
+ <path d="M150 330${TONGUE[f.tongue]}C240 372 176 366 150 330Z" fill="#d9565f"/><path d="${air}" class="air" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+ ${f.move=='up'?'<path d="M236 330V262M222 278L236 258L250 278" fill="none" stroke="#ffd166" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>':f.move=='down'?'<path d="M232 304V346M218 332L232 350L246 332" fill="none" stroke="#ffd166" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>':''}
+ <circle cx="${dx}" cy="${dy}" r="9" fill="#ffd166" stroke="#12233d" stroke-width="2"/>
+ <g font-family="Tajawal,sans-serif" font-weight="700" font-size="25" text-anchor="middle">${[...f.lab].sort((a,b)=>PT[a[1]][0]-PT[b[1]][0]).map((l,i)=>{const w=l[0].length*12+30,x=f.lab.length<2?250:i?327:160,[px,py]=PT[l[1]];return`<path d="M${x} 128L${px} ${py-(l[1]==f.dot?9:0)}" stroke="#12233d" stroke-width="2"/><rect x="${x-w/2}" y="82" width="${w}" height="48" rx="10" fill="${l[2]?c:'#fff'}"/><text x="${x}" y="115" fill="${l[2]?'#fff':'#12233d'}">${l[0]}</text>`}).join('')}</g></svg>`}
 // الصوت
 const au=new Audio;let raf,run=0,lit;
 const off=()=>{cancelAnimationFrame(raf);lit?.removeAttribute('data-on');document.querySelectorAll('.wave .p').forEach(e=>e.classList.remove('p'))};
+const hush=()=>{au.pause();run++;off()};
 function play(src,el,wave){off();const id=++run;lit=el;el?.setAttribute('data-on','');au.src=src;
  return new Promise(done=>{
   const end=()=>{if(id==run)off();done(id==run)};au.onended=end;au.onerror=end;
@@ -138,50 +126,80 @@ function play(src,el,wave){off();const id=++run;lit=el;el?.setAttribute('data-on
 const clip=(c,i)=>`audio/c/${c}-${+i+1}.mp3`;
 const txt=x=>x.p[0]+'<b>'+x.p[1]+'</b>'+x.p[2];
 const card=(c,i)=>{const x=EX[c][i];return`<div class="ex"><p class="q">${txt(x)}</p><small>سورة ${x.s}، الآية ${x.a}</small><div class="wave" aria-hidden="true">${x.w.map((h,j)=>`<i style="height:${h}%"${j/90>=x.r[0]&&j/90<=x.r[1]?' class="h"':''}></i>`).join('')}</div><div class="b"><button data-c="${c},${i}">▶ المثال</button><button data-a="${x.k}">الآية كاملة</button></div></div>`};
-$('defs').innerHTML=EXPLAIN.defs.map(d=>`<div class="${K[d.g][0]}"><b>${d.t}</b>${d.a}</div>`).join('');$('whyra').textContent=EXPLAIN.why;
-$('steps').innerHTML=EXPLAIN.steps.map(s=>`<li><div><b class="t">${s.t}</b><p>${s.a}</p></div><div class="sx">${s.ex.map(([g,c,i])=>`<button class="${K[g][0]}" data-c="${c},${i}"><span class="q">${txt(EX[c][i])}</span><small>▶ ${K[g][1]}</small></button>`).join('')}</div></li>`).join('');
-$('list').innerHTML=GROUPS.map(g=>`<div class="grp ${K[g.id][0]}"><h3>${g.t}<small>${g.d}</small></h3>${g.cases.map(c=>`<article class="case" id="${c.id}"><div><h4>${c.t}</h4><p>${c.n}</p></div><div class="exs">${EX[c.id].map((_,i)=>card(c.id,i)).join('')}</div></article>`).join('')}</div>`).join('');
-$('tb').innerHTML=GROUPS.map(g=>g.cases.map((c,i)=>`<tr class="${K[g.id][0]}">${i?'':`<td class="k" rowspan="${g.cases.length}">${K[g.id][1]}</td>`}<td>${c.t}</td><td class="q">${EX[c.id].slice(0,2).map(txt).join(' ، ')}</td></tr>`).join('')).join('');
 document.addEventListener('click',e=>{const b=e.target.closest('[data-c],[data-a]');if(!b)return;
- if(lit==b&&!au.paused){au.pause();run++;off();return}
+ if(lit==b&&!au.paused)return hush();
  if(b.dataset.a)play(`audio/a/${b.dataset.a}.mp3`,b);else play(clip(...b.dataset.c.split(',')),b,b.closest('.ex')?.querySelector('.wave'))});
-$('both').onclick=async()=>{for(const m of['m1','m2']){const b=$(m).querySelector('button');if(!await play(clip(...b.dataset.c.split(',')),b))return}};
-// الأسئلة
-const find=id=>GROUPS.flatMap(g=>g.cases).find(c=>c.id==id);let trail=[];
-function ask(k){const n=ASK[k];$('box').innerHTML=`<h3>${n.q}</h3>${n.h?`<p>${n.h}</p>`:''}<div class="o">${n.o.map((o,i)=>`<button data-i="${i}">${o[0]}</button>`).join('')}</div>${trail.length?'<div class="o"><button data-back>رجوع</button></div>':''}`;
- $('box').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('back'in b.dataset)return ask(trail.pop());if(!b.dataset.i)return;const t=n.o[b.dataset.i][1];trail.push(k);t.go?ask(t.go):show(...t.r)}}
-function show(g,id){const c=find(id),i=0;$('box').innerHTML=`<div class="${K[g][0]}"><span class="res">الراء ${g=='w'?'يجوز فيها الوجهان':K[g][1]}</span><p style="margin-bottom:12px">${c.n}</p><div class="exs">${EX[id].map((_,i)=>card(id,i)).join('')}</div></div><div class="o"><button data-back>رجوع</button><button data-new>راء أخرى</button></div>`;
- $('box').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('back'in b.dataset)ask(trail.pop());if('new'in b.dataset){trail=[];ask('a')}}}
-ask('a');
-// الاختبار
-const pool=GROUPS.filter(g=>g.id!='w').flatMap(g=>g.cases.flatMap(c=>EX[c.id].map((x,i)=>({g:g.id,c,x,i}))));let set,at,ok;
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-function start(){set=mix([...mix(pool.filter(q=>q.g=='f')).slice(0,5),...mix(pool.filter(q=>q.g=='r')).slice(0,5)]);at=ok=0;next()}
-function next(){if(at==set.length){$('qz').innerHTML=`<h3>أجبت عن ${ok} من ${set.length} إجابة صحيحة</h3><div class="o"><button id="again">اختبار جديد</button></div>`;$('again').onclick=start;return}
- const q=set[at],wq=q.c.id.startsWith('waqf');$('qz').innerHTML=`<small>السؤال ${at+1} من ${set.length}${wq?'، عند الوقف على الكلمة':''}</small><p class="q">${txt(q.x)}</p><div class="o"><button data-g="f">مفخمة</button><button data-g="r">مرققة</button></div><p id="why" aria-live="polite"></p><div class="o"><button id="nx" hidden>${at==set.length-1?'النتيجة':'السؤال التالي'}</button></div>`;
- $('qz').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{const good=b.dataset.g==q.g;ok+=good;$('qz').querySelectorAll('[data-g]').forEach(o=>{o.disabled=true;if(o.dataset.g==q.g)o.className='ok'});if(!good)b.className='no';
-  $('why').textContent=(good?'أحسنت. ':'الصواب أنها '+K[q.g][1]+'. ')+'السبب: '+q.c.t+'.';$('nx').hidden=false;play(clip(q.c.id,q.i),null)});
- $('nx').onclick=()=>{at++;next()}}
-start();
-// خانة الأسئلة: نبحث في الإجابات الجاهزة، والسؤال لا يغادر الجهاز إلا إذا أرسله الطالب
 const flat=t=>t.replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\u0621-\u064a\s]/g,' ');
-const stop=new Set(flat('ما ماذا هل كيف لماذا متى اين في من على عن الى هو هي هذا هذه ان اذا حكم الراء راء كلمة سورة عند قبل بعد قبلها بعدها التي الذي يا شيخ استاذ لو سمحت اريد اعرف انطق اقرا مع او ثم لا نعم كل الفرق').split(/\s+/));
+const stop=new Set(flat('ما ماذا هل كيف لماذا متى اين في من على عن الى هو هي هذا هذه ان اذا حكم الراء راء النون كلمة سورة عند قبل بعد قبلها بعدها التي الذي يا شيخ استاذ لو سمحت اريد اعرف انطق اقرا مع او ثم لا نعم كل الفرق').split(/\s+/));
 const stem=w=>w.length>4?w.replace(/^(وال|بال|فال|كال|لل|ال)/,''):w;
-const words=t=>[...new Set(flat(t).split(/\s+/).filter(w=>w.length>1&&!stop.has(w)).map(stem))];
-const idx=FAQ.map(f=>({k:new Set(words(f.k)),q:new Set(words(f.q))})),df=w=>idx.filter(x=>x.k.has(w)||x.q.has(w)).length;
-const search=t=>{const ws=words(t);return FAQ.map((f,i)=>({f,s:ws.reduce((n,w)=>n+(idx[i].k.has(w)||idx[i].q.has(w)?(/^(مفخم|مرقق|تفخيم|ترقيق|وقف|ساكن)/.test(w)?.4:1)/df(w):0),0)})).filter(x=>x.s>=.25).sort((a,b)=>b.s-a.s).slice(0,3).filter((x,_,a)=>x.s>=a[0].s*.4)};
-const qa=(f,open)=>`<details${open?' open':''}><summary>${f.q}</summary><p>${f.a}</p>${f.c?`<a href="#${f.c}">اسمع الأمثلة</a>`:''}</details>`;
-$('fl').innerHTML=FAQ.map(f=>qa(f)).join('');
-const msg=()=>`السلام عليكم، عندي سؤال عن أحكام الراء${$('qn').value.trim()?`\nالاسم: ${$('qn').value.trim()}`:''}\nالسؤال: ${$('qt').value.trim()}`;
-const link=()=>{$('wa').href=`https://wa.me/${TEACHER}?text=${encodeURIComponent(msg())}`;$('cm').textContent=''};
-let last='';
-function answer(){const t=$('qt').value.trim();try{localStorage.setItem('raa-q',t)}catch{}
- $('send').hidden=t.length<3;link();const r=t.length<3?[]:search(t),key=t.length<3?'':r.map(x=>x.f.q).join()||'-';if(key==last)return;last=key;
- $('fa').innerHTML=!key?'':r.length?'<p>أقرب الإجابات إلى سؤالك:</p>'+r.map((x,i)=>qa(x.f,!i)).join(''):'<p>لا توجد إجابة جاهزة لهذا السؤال.</p>'}
-$('qt').oninput=answer;$('qn').oninput=link;
-$('cp').onclick=async()=>{try{await navigator.clipboard.writeText(msg());$('cm').textContent='نُسخ السؤال.'}catch{$('cm').textContent='تعذر النسخ. حدد السؤال وانسخه بيدك.'}};
-try{$('qt').value=localStorage.getItem('raa-q')||''}catch{}answer();
-// داخل إطار العرض لا تعمل الطباعة، فنخفي زرها
-if(self!==top)$('print').hidden=true;$('print').onclick=()=>print();
+const words=t=>{const l=flat(t).split(/\s+/).filter(Boolean);return[...new Set([...l.filter(w=>w.length>1&&!stop.has(w)).map(stem),...l.slice(1).map((w,i)=>l[i]=='من'?'من_'+stem(w):'').filter(Boolean)])]};
+
+// أجزاء القسم. id كل جزء: معرّف القسم ثم اسم الجزء، مثل noon-quiz
+const NAV=[['explain','الشرح'],['look','الرسم والصوت'],['ask','اعرف الحكم'],['cases','الحالات والأمثلة'],['errors','أخطاء شائعة'],['sheet','الورقة الملخصة'],['question','اسأل'],['quiz','اختبر نفسك']];
+const sec=(s,h,b)=>`<section id="${T.id}-${s}" data-s="${s}"><div class="w"><h2>${h}</h2>${b}</div></section>`;
+function open(t){
+ T=t;K=t.K;const E=t.explain,cls=g=>K[g][0];
+ $('topic').innerHTML=`<header><div class="w"><h1>${t.t}</h1><p>${t.d}</p></div></header>
+<nav aria-label="أجزاء القسم"><div class="w"><button id="back">كل الأقسام</button>${NAV.map(n=>`<a href="#${t.id}-${n[0]}">${n[1]}</a>`).join('')}</div></nav>`
++sec('explain','شرح الحكم',`<div class="defs">${E.defs.map(d=>`<div class="${cls(d.g)}"><b>${d.t}</b>${d.a}</div>`).join('')}</div><h3>${E.whyT}</h3><p class="rd">${E.why}</p><h3>${E.stepsT}</h3><ol class="steps">${E.steps.map(s=>`<li><div><b class="t">${s.t}</b><p>${s.a}</p></div><div class="sx">${s.ex.map(([g,c,i,l])=>`<button class="${cls(g)}" data-c="${c},${i}"><span class="q">${txt(EX[c][i])}</span><small>▶ ${l||K[g][1]}</small></button>`).join('')}</div></li>`).join('')}</ol>`)
++sec('look','انظر واسمع',`<p class="lk">${t.lookD}</p><div class="duo${t.figs.length>2?' n':''}">${t.figs.map(f=>`<figure class="${cls(f.g)}">${mouth(f)}<h2>${f.t}</h2><figcaption>${f.cap}</figcaption><button data-c="${f.ex}">▶ ${plain(EX[f.ex[0]][f.ex[1]])}</button></figure>`).join('')}</div><button class="both" id="both">▶ قارن: اسمعها متتالية</button>`)
++sec('ask',t.askT,`<p class="sub">أجب وستصل إلى الحكم مع مثاله.</p><div id="box" aria-live="polite"></div>`)
++sec('cases','الحالات والأمثلة',`<p class="sub">${t.waveD}</p>${t.groups.map(g=>`<div class="grp ${cls(g.id)}"><h3>${g.t}<small>${g.d}</small></h3>${g.cases.map(c=>`<article class="case" id="${t.id}-${c.id}"><div><h4>${c.t}</h4>${c.s?`<span class="lt">${c.s}</span>`:''}<p>${c.n}</p>${c.how?`<ol class="how">${c.how.map(h=>`<li>${h}</li>`).join('')}</ol>`:''}</div><div class="exs">${EX[c.id].map((_,i)=>card(c.id,i)).join('')}</div></article>`).join('')}</div>`).join('')}`)
++sec('errors','أخطاء شائعة',`<ul class="err">${t.errors.map(e=>`<li><b>${e[0]}</b>${e[1]}</li>`).join('')}</ul>`)
++sec('sheet','الورقة الملخصة',`<button class="pl" id="print" style="margin-top:10px">اطبع الورقة</button><div class="sheet"><table><thead><tr><th>الحكم</th><th>${t.th}</th><th>مثال</th></tr></thead><tbody>${t.groups.map(g=>g.cases.map((c,i)=>`<tr class="${cls(g.id)}">${i?'':`<td class="k" rowspan="${g.cases.length}">${K[g.id][1]}</td>`}<td>${c.s&&g.cases.length>1?`<b>${c.t}</b><br>`:''}${c.s||c.t}</td><td class="q">${EX[c.id].slice(0,2).map(txt).join(' ، ')}</td></tr>`).join('')).join('')}</tbody></table></div>`)
++sec('question','أشكل عليك شيء؟ اسأل',`<p class="sub">اكتب سؤالك أو الكلمة التي أشكلت عليك، وستظهر لك أقرب الإجابات. وإن لم تجد جوابك فأرسل السؤال إلى معلمك.</p>
+<label for="qt">سؤالك</label><textarea id="qt" rows="3" maxlength="500" placeholder="${t.ph}"></textarea><div id="fa" aria-live="polite"></div>
+<div id="send" hidden><p><b>لم تجد جوابك؟</b> أرسل سؤالك إلى معلمك بالواتساب.</p><label for="qn">اسمك (اختياري)</label><input id="qn" maxlength="60" autocomplete="name"><div class="o"><a id="wa" target="_blank" rel="noopener">أرسل إلى المعلم</a><button id="cp">انسخ السؤال</button></div><p id="cm" role="status"></p></div>
+<h3>أسئلة يكثر السؤال عنها</h3><div id="fl"></div>`)
++sec('quiz','اختبر نفسك',`<p class="sub">${t.quizD}</p><div id="qz"></div>`);
+ $('back').onclick=()=>{location.hash='home'};
+ const bs=[...document.querySelectorAll('.duo button')];
+ $('both').onclick=async()=>{for(const b of bs)if(!await play(clip(...b.dataset.c.split(',')),b))return};
+ asking();asker();quiz();
+ if(self!==top)$('print').hidden=true;$('print').onclick=()=>print();
+}
+const plain=x=>`<span style="font-family:'Amiri Quran',Amiri,serif;font-size:22px;font-weight:400;line-height:1.9">${x.p.join('')}</span>`;
+function asking(){
+ const find=id=>T.groups.flatMap(g=>g.cases).find(c=>c.id==id);let trail=[];
+ function ask(k){const n=T.ask[k];$('box').innerHTML=`<h3>${n.q}</h3>${n.h?`<p>${n.h}</p>`:''}<div class="o">${n.o.map((o,i)=>`<button data-i="${i}">${o[0]}</button>`).join('')}</div>${trail.length?'<div class="o"><button data-back>رجوع</button></div>':''}`;
+  $('box').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('back'in b.dataset)return ask(trail.pop());if(!b.dataset.i)return;const t=n.o[b.dataset.i][1];trail.push(k);t.go?ask(t.go):show(...t.r)}}
+ function show(g,id){const c=find(id);$('box').innerHTML=`<div class="${K[g][0]}"><span class="res">${T.res(g,c)}</span><p style="margin-bottom:12px">${c.n}</p><div class="exs">${EX[id].slice(0,3).map((_,i)=>card(id,i)).join('')}</div></div><div class="o"><button data-back>رجوع</button><button data-new>ابدأ من جديد</button></div>`;
+  $('box').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('back'in b.dataset)ask(trail.pop());if('new'in b.dataset){trail=[];ask('a')}}}
+ ask('a')}
+// خانة الأسئلة: نبحث في الإجابات الجاهزة، والسؤال لا يغادر الجهاز إلا إذا أرسله الطالب
+function asker(){
+ const F=T.faq,name=T.about,key='q-'+T.id,id0=T.id;
+ const idx=F.map(f=>({k:new Set(words(f.k)),q:new Set(words(f.q))})),df=w=>idx.filter(x=>x.k.has(w)||x.q.has(w)).length;
+ const search=t=>{const ws=words(t);return F.map((f,i)=>({f,s:ws.reduce((n,w)=>n+(idx[i].k.has(w)||idx[i].q.has(w)?(/^(مفخم|مرقق|تفخيم|ترقيق|وقف|ساكن|تنوين)/.test(w)?.4:1)/df(w):0),0)})).filter(x=>x.s>=.2).sort((a,b)=>b.s-a.s).slice(0,3).filter((x,_,a)=>x.s>=a[0].s*.4)};
+ const qa=(f,o)=>`<details${o?' open':''}><summary>${f.q}</summary><p>${f.a}</p>${f.c?`<a href="#${id0}-${f.c}">اسمع الأمثلة</a>`:''}</details>`;
+ $('fl').innerHTML=F.map(f=>qa(f)).join('');
+ const msg=()=>`السلام عليكم، عندي سؤال عن ${name}${$('qn').value.trim()?`\nالاسم: ${$('qn').value.trim()}`:''}\nالسؤال: ${$('qt').value.trim()}`;
+ const link=()=>{$('wa').href=`https://wa.me/${TEACHER}?text=${encodeURIComponent(msg())}`;$('cm').textContent=''};
+ let last='';
+ function answer(){const t=$('qt').value.trim();try{localStorage.setItem(key,t)}catch{}
+  $('send').hidden=t.length<3;link();const r=t.length<3?[]:search(t),k=t.length<3?'':r.map(x=>x.f.q).join()||'-';if(k==last)return;last=k;
+  $('fa').innerHTML=!k?'':r.length?'<p>أقرب الإجابات إلى سؤالك:</p>'+r.map((x,i)=>qa(x.f,!i)).join(''):'<p>لا توجد إجابة جاهزة لهذا السؤال.</p>'}
+ $('qt').oninput=answer;$('qn').oninput=link;
+ $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(msg());$('cm').textContent='نُسخ السؤال.'}catch{$('cm').textContent='تعذر النسخ. حدد السؤال وانسخه بيدك.'}};
+ try{$('qt').value=localStorage.getItem(key)||''}catch{}answer()}
+function quiz(){
+ const Q=T.quiz,pool=T.groups.filter(g=>Q.includes(g.id)).flatMap(g=>g.cases.flatMap(c=>EX[c.id].map((x,i)=>({g:g.id,c,x,i}))));let set,at,ok;
+ // عشرة أسئلة موزعة على الأحكام
+ function start(){const by=Q.map(g=>mix(pool.filter(q=>q.g==g)));set=[];while(set.length<10&&by.some(b=>b.length))for(const b of by)if(b.length&&set.length<10)set.push(b.pop());set=mix(set);at=ok=0;next()}
+ function next(){if(at==set.length){$('qz').innerHTML=`<h3>أجبت عن ${ok} من ${set.length} إجابة صحيحة</h3><div class="o"><button id="again">اختبار جديد</button></div>`;$('again').onclick=start;return}
+  const q=set[at],wq=q.c.id.startsWith('waqf');$('qz').innerHTML=`<small>السؤال ${at+1} من ${set.length}${wq?'، عند الوقف على الكلمة':''}</small><p class="q">${txt(q.x)}</p><div class="o">${Q.map(g=>`<button data-g="${g}">${K[g][1]}</button>`).join('')}</div><p id="why" aria-live="polite"></p><div class="o"><button id="nx" hidden>${at==set.length-1?'النتيجة':'السؤال التالي'}</button></div>`;
+  $('qz').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{const good=b.dataset.g==q.g;ok+=good;$('qz').querySelectorAll('[data-g]').forEach(o=>{o.disabled=true;if(o.dataset.g==q.g)o.className='ok'});if(!good)b.className='no';
+   $('why').textContent=(good?'أحسنت. ':`الصواب: ${K[q.g][1]}. `)+(q.c.s?`${q.c.t}، وحروفه: ${q.c.s}`:`السبب: ${q.c.t}.`);$('nx').hidden=false;play(clip(q.c.id,q.i),null)});
+  $('nx').onclick=()=>{at++;next()}}
+ start()}
+// الشاشة الأولى
+$('tops').innerHTML=TOPICS.map(t=>`<a href="#${t.id}"><span class="big" aria-hidden="true">${t.big}</span><div><b>${t.t}</b><ul>${Object.values(t.K).map(k=>`<li class="${k[0]}">${k[1]}</li>`).join('')}</ul><span class="go">ابدأ</span></div></a>`).join('');
+function route(){const h=location.hash.slice(1),t=TOPICS.find(t=>h==t.id||h.startsWith(t.id+'-')),was=T;
+ if(!t||t!=T||h==t.id)hush();
+ if(t&&t!=T)open(t);if(!t)T=null;
+ $('home').hidden=!!t;$('topic').hidden=!t;
+ const el=t&&h!=t.id&&$(h);if(el)el.scrollIntoView();else if(t!=was||!t||h==t.id)scrollTo(0,0)}
+addEventListener('hashchange',route);route();
 }
 </script></body></html>
